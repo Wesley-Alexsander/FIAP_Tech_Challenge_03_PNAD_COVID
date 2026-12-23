@@ -1,0 +1,163 @@
+[
+  {
+    "Action": {
+      "Operation": "DELETE",
+      "Parameters": {
+        "sourceColumns": "[\"Dicionário das variáveis da PNAD COVID\"]"
+      }
+    }
+  },
+  {
+    "Action": {
+      "Operation": "RENAME",
+      "Parameters": {
+        "sourceColumn": "_1",
+        "targetColumn": "codigo_variavel"
+      }
+    }
+  },
+  {
+    "Action": {
+      "Operation": "RENAME",
+      "Parameters": {
+        "sourceColumn": "_2",
+        "targetColumn": "quesito"
+      }
+    }
+  },
+  {
+    "Action": {
+      "Operation": "RENAME",
+      "Parameters": {
+        "sourceColumn": "_3",
+        "targetColumn": "descricao"
+      }
+    }
+  },
+  {
+    "Action": {
+      "Operation": "RENAME",
+      "Parameters": {
+        "sourceColumn": "_4",
+        "targetColumn": "categorias"
+      }
+    }
+  },
+  {
+    "Action": {
+      "Operation": "RENAME",
+      "Parameters": {
+        "sourceColumn": "descricao",
+        "targetColumn": "quesito_descricao"
+      }
+    }
+  },
+  {
+    "Action": {
+      "Operation": "RENAME",
+      "Parameters": {
+        "sourceColumn": "_5",
+        "targetColumn": "categorias_descricao"
+      }
+    }
+  },
+  {
+    "Action": {
+      "Operation": "DELETE",
+      "Parameters": {
+        "sourceColumns": "[\"_6\"]"
+      }
+    }
+  },
+  {
+    "Action": {
+      "Operation": "FILL_WITH_LAST_VALID",
+      "Parameters": {
+        "columnDataType": "string",
+        "sourceColumn": "codigo_variavel"
+      }
+    }
+  },
+  {
+    "Action": {
+      "Operation": "FILL_WITH_LAST_VALID",
+      "Parameters": {
+        "columnDataType": "string",
+        "sourceColumn": "quesito"
+      }
+    }
+  },
+  {
+    "Action": {
+      "Operation": "FILL_WITH_LAST_VALID",
+      "Parameters": {
+        "columnDataType": "string",
+        "sourceColumn": "quesito_descricao"
+      }
+    }
+  },
+  {
+    "Action": {
+      "Operation": "UPPER_CASE",
+      "Parameters": {
+        "sourceColumn": "codigo_variavel"
+      }
+    }
+  },
+  {
+    "Action": {
+      "Operation": "UPPER_CASE",
+      "Parameters": {
+        "sourceColumn": "quesito"
+      }
+    }
+  },
+  {
+    "Action": {
+      "Operation": "DELETE",
+      "Parameters": {
+        "sourceColumns": "[\"_7\",\"_8\",\"_9\",\"_10\",\"_11\",\"_12\",\"_13\",\"_14\",\"_15\",\"_16\",\"_17\",\"_18\",\"_19\",\"_20\",\"_21\",\"_22\",\"_23\",\"_24\",\"_25\"]"
+      }
+    }
+  },
+  {
+    "Action": {
+      "Operation": "REMOVE_COMBINED",
+      "Parameters": {
+        "collapseConsecutiveWhitespace": "false",
+        "removeAllPunctuation": "false",
+        "removeAllQuotes": "true",
+        "removeAllWhitespace": "false",
+        "removeCustomCharacters": "false",
+        "removeCustomValue": "false",
+        "removeLeadingAndTrailingPunctuation": "false",
+        "removeLeadingAndTrailingQuotes": "false",
+        "removeLeadingAndTrailingWhitespace": "false",
+        "removeLetters": "false",
+        "removeNumbers": "false",
+        "removeSpecialCharacters": "false",
+        "sourceColumn": "quesito_descricao"
+      }
+    }
+  },
+  {
+    "Action": {
+      "Operation": "REMOVE_COMBINED",
+      "Parameters": {
+        "collapseConsecutiveWhitespace": "false",
+        "removeAllPunctuation": "false",
+        "removeAllQuotes": "true",
+        "removeAllWhitespace": "false",
+        "removeCustomCharacters": "false",
+        "removeCustomValue": "false",
+        "removeLeadingAndTrailingPunctuation": "false",
+        "removeLeadingAndTrailingQuotes": "false",
+        "removeLeadingAndTrailingWhitespace": "false",
+        "removeLetters": "false",
+        "removeNumbers": "false",
+        "removeSpecialCharacters": "false",
+        "sourceColumn": "categorias_descricao"
+      }
+    }
+  }
+]
